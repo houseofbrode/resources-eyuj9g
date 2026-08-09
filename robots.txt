@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://houseofbrode.github.io/resources-eyuj9g/sitemap.xml
